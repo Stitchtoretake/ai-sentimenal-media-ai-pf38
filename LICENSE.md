@@ -1,4 +1,4 @@
-# 
+# New AI Sentiment Analysis for Social Media tools. Featuring feature-extraction and data-augmentation — optimized for maximum performance.
 
 
 
